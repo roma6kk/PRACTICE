@@ -1,32 +1,15 @@
-import { useState } from 'react'
-import './App.css'
-import searchIcon from './assets/search.svg'
-import moreIcon from './assets/more.svg'
-
+import Header from './components/Header'
+import Main from './components/Main'
+import Footer from './components/Footer'
+import styles from './styles/App.module.css'
 function App() {
   return (
-    <>
-      <header>
-        <button>DudeShape</button>
-        <button>Home</button>
-        <button>Features</button>
-        <button>Contact</button>
-        <button>
-          <img src={searchIcon} alt="Search" />
-        </button>
-        <button>
-          <img src={moreIcon} alt="More" />
-        </button>
-      </header>
-      <main>
-        <h1>DudeShape</h1>
-        <p>DudeShape is a platform for creating and sharing shapes.</p>
-      </main>
-      <footer>
-        
-      </footer>
-    </>
-  )
+    <div className={styles.app}>
+      <Header />
+      <Main />
+      <Footer />
+    </div>
+  );
 }
 
-export default App
+export default App;
