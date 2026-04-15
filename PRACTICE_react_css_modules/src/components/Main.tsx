@@ -109,6 +109,52 @@ export default function Main() {
           </div>
           </div>
         </div>
+      <div className={styles.all_furniture}>
+        <h1>All Furniture</h1>
+        <div className={styles.all_furniture_by}>
+          <button>Shop by Room</button>
+          <button>Shop by Category</button>
+          <button>Shop by Style</button>
+        </div>
+        <div className={styles.all_furniture_info}>
+          <img src='../../public/all_furniture.png'/>
+          <div className={styles.all_furniture_buttons}>
+            <button>Living Room</button>
+            <button>Kitchen</button>
+            <button>Dining Room</button>
+            <button>Office</button>
+            <button>Bed Room</button>
+            <button>Hallway</button>
+          </div>
+        </div>
+      </div>
+      <div className={styles.customers}>
+        <img className={styles.customers_left} src='../../public/customers.png'/>
+        <div className={styles.customers_right}>
+          <h1>
+            Our customers are verry important to us
+          </h1>
+          <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque maxime possimus repudiandae officia sapiente numquam quidem nulla inventore cumque natus adipisci doloremque, aliquam ipsam unde!</p>
+          <div className={styles.comment}>
+            <img src='../../public/favicon.svg'/>
+            <div className={styles.comment_info}>
+              <p>Mr Johnson</p>
+              <div className={styles.comment_rating}>
+                <img src='../../public/favicon.svg'/>
+                <p>4.8</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className={styles.subscribe}>
+        <h1>Subscribe to get the latest news about us</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur maxime distinctio laborum, magni culpa qui.</p>
+        <div className={styles.email}>
+          <input className={styles.email_input} placeholder='Enter your email'></input>
+          <button>Register</button>
+        </div>
+      </div>
     </main>
   );
 }

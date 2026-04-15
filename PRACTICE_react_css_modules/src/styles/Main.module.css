@@ -48,7 +48,7 @@
     display: block;
     width: 130%;
     max-width: 28rem;
-    transform: translate(0.5rem, 0.5rem);
+    transform: translate(0.75rem, 1.5rem);
   }
 
   .about_images_front{
@@ -117,3 +117,98 @@
     justify-content: space-between;
     padding: 0 1rem;
   }
+
+  .all_furniture{
+    text-align: center;
+  }
+
+  .all_furniture_by{
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 18rem;
+  }
+
+  .all_furniture_info{
+    display: flex;
+  }
+  .all_furniture_info img{
+    width: 50%;
+  }
+
+  .all_furniture_buttons{
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    margin: 1rem 6rem;
+  }
+
+  .all_furniture_buttons button{
+    margin: 1rem;
+    width: 12rem;
+    height: 6rem;
+  }
+
+
+.customers {
+  display: flex;
+  margin: 6rem 0;
+}
+
+.customers_left{
+  width: 150%;
+}
+.customers_right {
+  display: flex;
+  padding: 2rem;
+  flex-direction: column;
+}
+
+.customers_info img {
+  width: 10%;
+}
+
+.comment{
+  display: flex;
+  margin-top: 2rem;
+}
+
+.comment_rating{
+  display: flex;
+  align-items: center;
+}
+.comment_rating img{
+  display: flex;
+  width: 20%;
+}
+
+.subscribe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(195, 201, 199);
+}
+
+.subscribe h1,
+.subscribe p{
+  width: 24rem;
+  margin: 1rem;
+  text-align: center;
+}
+
+.email{
+  margin: 2rem;
+}
+.email button{
+  height: 3rem;
+  background-color: #074946;
+  color: white;
+  width: 6rem;
+}
+.email_input{
+  border: none;
+  width: 18rem;
+  height: 3rem;
+
+} 

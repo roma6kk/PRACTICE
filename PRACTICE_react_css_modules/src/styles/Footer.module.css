@@ -1,0 +1,56 @@
+.footer{
+  background-color: rgb(29, 135, 135);
+  color: white;
+  margin-top: 6rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 6fr 1fr;
+}
+
+.dudeshape{
+  padding: 3rem;
+}
+.images{
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.images img{
+  width: 10%;
+}
+.copyright{
+  text-align: center;
+  grid-column: 2;
+  border-top: 1px solid whitesmoke;
+}
+
+
+.info{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3rem 0;
+}
+.info p{
+  margin-top: 1rem;
+}
+
+.subscribe{
+  padding: 3rem;
+}
+
+.subscribe p {
+  margin-top: 1rem;
+}
+
+.footer_email{
+  margin-top: 1rem;
+  display: flex;
+}
+
+.footer_email input{
+  height: 3rem;
+}
+
+.footer_email button{
+  background-color: orange;
+}
