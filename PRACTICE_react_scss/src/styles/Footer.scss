@@ -1,0 +1,46 @@
+@use './variables.scss' as *;
+
+footer{
+  padding: $primary-padding;
+  margin: 3rem 0;
+}
+
+.top_footer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.links{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  .info{
+    display: flex;
+    flex-direction: column;
+  }
+  .admin{
+    display: flex;
+    flex-direction: column;
+  }
+  .newsletter{
+
+  }
+}
+
+.bottom_footer{
+  display: grid;
+  margin-top: 3rem;
+  padding-top: 3rem;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  border-top: 1px solid black;
+  .rights{
+    display: flex;
+    justify-content: flex-start;
+  }
+  .footer_bottom_images{
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+  }
+}

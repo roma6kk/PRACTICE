@@ -1,0 +1,35 @@
+@use './variables.scss' as *;
+
+.container{
+  display: flex;
+  margin: 6rem 0;
+  flex-direction: column;
+  background-color: whitesmoke;
+  h2{
+    width: 60%;
+  }
+  .content{
+    display: flex;
+    align-items: center;
+    gap: 6rem;
+    img{
+      height: 100%;
+      width: 30%;
+    }
+    .info{
+      .info_image{
+        border-top: 1px solid black;
+        border-top: 1px solid black;
+        display: flex;
+        align-items: center;
+        margin: 0.5rem 0rem;
+        img{
+          height: 2rem;
+        }
+      }
+      p{
+
+      }
+    }
+  }
+}

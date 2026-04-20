@@ -1,0 +1,13 @@
+@use './variables.scss' as *;
+
+.start{
+  padding: $primary_padding;
+  background-color: aqua;
+  padding: 1rem;
+  margin: $primary-padding;
+  margin-top: 3rem;
+  .start_trial{
+    display: flex;
+    gap: 1rem;
+  }
+}
