@@ -1,0 +1,11 @@
+@use './variables.scss' as *;
+
+.tasks_container{
+  padding: $primary_padding;
+  display: flex;
+  flex-direction: column;
+  .tasks_info{
+    display: flex;
+    gap: 1.5rem;
+  }
+}

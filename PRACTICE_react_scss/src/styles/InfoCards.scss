@@ -1,0 +1,22 @@
+@use '../styles/variables.scss' as *;
+
+.info_cards{
+  display: flex;
+  gap: 3rem;
+  margin: $primary-padding;
+  margin-top: 6rem;
+  .card1{
+    background-color: #ffff00;
+    padding: 1rem;
+  }
+  .card2{
+    background-color: aquamarine;
+    padding: 1rem;
+
+  }
+  .card3{
+    background-color: #ffc0cb;
+    padding: 1rem;
+
+  }
+}

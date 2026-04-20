@@ -1,0 +1,26 @@
+@use './variables.scss' as *;
+
+.blog{
+  display: flex;
+  flex-direction: column;
+  background-color: whitesmoke;
+  .header{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    button{
+      width: max-content;
+      background-color: whitesmoke;
+      border: none;
+    }
+  }
+  .blogs{
+    display: flex;
+    gap: 2rem;
+    .blog_card{
+      img{
+        width: 50%;
+      }
+    }
+  }
+}
