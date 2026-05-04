@@ -1,0 +1,13 @@
+@use './variables.scss' as *;
+
+.track_container {
+  display: flex;
+  background-color: $color-blue;
+  img {
+    padding: $spacing-3;
+    width: 50%;
+  }
+  .track_content {
+    padding: $spacing-2;
+  }
+}

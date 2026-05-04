@@ -1,0 +1,47 @@
+@use './variables.scss' as *;
+
+footer {
+  padding: $primary-padding;
+  margin: $spacing-3 0;
+}
+
+.top_footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+
+  .info {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .admin {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.bottom_footer {
+  display: grid;
+  margin-top: $spacing-3;
+  padding-top: $spacing-3;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  border-top: $border-top-black;
+
+  .rights {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .footer_bottom_images {
+    display: flex;
+    justify-content: flex-end;
+    gap: $spacing-small;
+  }
+}

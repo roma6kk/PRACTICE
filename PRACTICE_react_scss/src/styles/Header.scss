@@ -1,0 +1,36 @@
+@use './variables.scss' as *;
+header {
+  padding: $primary-padding;
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  align-items: center;
+  .home {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    img {
+      height: 2rem;
+    }
+  }
+  .navigation {
+    ul {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      li {
+        list-style: none;
+      }
+    }
+
+  }
+  .buttons {
+    display: flex;
+    align-items: center;
+    gap: $spacing-1;
+    justify-content: flex-end;
+    a {
+      font-size: $spacing-1;
+      color: $color-text-secondary;
+    }
+  }
+}

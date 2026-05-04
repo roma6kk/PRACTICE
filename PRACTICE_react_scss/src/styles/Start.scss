@@ -1,0 +1,16 @@
+@use './variables.scss' as *;
+
+.startinfo {
+  padding: $spacing-1;
+  background-color: $color-aqua;
+  margin: $primary-padding;
+  margin-top: $spacing-3;
+  .startinfo__buttons {
+    display: flex;
+    gap: $spacing-1;
+    .Button {
+      background-color: $color-aqua;
+      color: black;
+    }
+  }
+}

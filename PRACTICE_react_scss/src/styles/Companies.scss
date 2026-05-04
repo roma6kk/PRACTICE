@@ -1,0 +1,12 @@
+@use '../styles/variables.scss' as *;
+.companies {
+  padding: $primary-padding;
+  margin-top: $spacing-6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  .items {
+    display: flex;
+    gap: $spacing-3;
+  }
+}

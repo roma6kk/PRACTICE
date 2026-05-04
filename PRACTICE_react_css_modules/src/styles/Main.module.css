@@ -1,0 +1,214 @@
+.banner {
+  display: flex;
+  justify-content: center;
+  }
+
+  .banner_content {
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+    background-color: #074946;
+    color: white;
+  }
+  .banner_content a {
+    display: inline-block;
+    width:fit-content;
+    padding: 1rem;
+    margin-top: 1rem;
+    background-color: #fff;
+    color: #074946;
+  }
+
+.payment{
+  display: flex;
+  margin: 6rem 3rem;
+  flex-direction: column;
+  align-items: center;
+}
+  .payment_images {
+    display: flex;
+    width: 80%;
+    padding: 1rem;
+    justify-content: space-between;
+  }
+
+.about{
+  display: flex;
+}
+  .about_images{
+    position: relative;
+    margin: 1rem 6rem 0 3rem;
+    width: max-content;
+    max-width: min(22rem, 100%);
+    flex-shrink: 0;
+    min-width: 0;
+  }
+
+  .about_images_back{
+    display: block;
+    width: 130%;
+    max-width: 28rem;
+    transform: translate(0.75rem, 1.5rem);
+  }
+
+  .about_images_front{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 130%;
+    height: auto;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .about_content{
+    padding: 1rem;
+    min-width: 0;
+
+  }
+
+  .about_content_features{
+    display: flex;
+    margin: 1rem;
+  }
+
+
+.our{
+  padding: 3rem;
+}
+  .cards{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+  .card{
+    display: flex;
+    margin: 1rem;
+    min-width: 30%;
+    flex-direction: column;
+    background-color: white;
+  }
+  .card img{
+    height: 60%;
+  }
+  .card_name{
+    min-width: 70%;
+  }
+  .card_description{
+    display: flex;
+    align-items: center;
+    padding: 2rem 1rem;
+  }
+  .like_share_btns{
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .like_btn{
+    background-color: red;
+    margin: 25%;
+  }
+  .share_btn{
+    background-color: gray;
+    margin: 5%;
+  }
+  .buy_info{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 1rem;
+  }
+
+  .all_furniture{
+    text-align: center;
+  }
+
+  .all_furniture_by{
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem 18rem;
+  }
+
+  .all_furniture_info{
+    display: flex;
+  }
+  .all_furniture_info img{
+    width: 50%;
+  }
+
+  .all_furniture_buttons{
+    display: grid;
+    justify-content: space-between;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    margin: 1rem 6rem;
+  }
+
+  .all_furniture_buttons button{
+    margin: 1rem;
+    width: 12rem;
+    height: 6rem;
+  }
+
+
+.customers {
+  display: flex;
+  margin: 6rem 0;
+}
+
+.customers_left{
+  width: 150%;
+}
+.customers_right {
+  display: flex;
+  padding: 2rem;
+  flex-direction: column;
+}
+
+.customers_info img {
+  width: 10%;
+}
+
+.comment{
+  display: flex;
+  margin-top: 2rem;
+}
+
+.comment_rating{
+  display: flex;
+  align-items: center;
+}
+.comment_rating img{
+  display: flex;
+  width: 20%;
+}
+
+.subscribe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(195, 201, 199);
+}
+
+.subscribe h1,
+.subscribe p{
+  width: 24rem;
+  margin: 1rem;
+  text-align: center;
+}
+
+.email{
+  margin: 2rem;
+}
+.email button{
+  height: 3rem;
+  background-color: #074946;
+  color: white;
+  width: 6rem;
+}
+.email_input{
+  border: none;
+  width: 18rem;
+  height: 3rem;
+
+} 

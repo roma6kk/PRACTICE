@@ -1,0 +1,20 @@
+@use '../styles/variables.scss' as *;
+
+.info_cards {
+  display: flex;
+  gap: $spacing-3;
+  margin: $primary-padding;
+  margin-top: $spacing-6;
+  .card1 {
+    background-color: $color-yellow;
+    padding: $spacing-1;
+  }
+  .card2 {
+    background-color: $color-aquamarine;
+    padding: $spacing-1;
+  }
+  .card3 {
+    background-color: $color-pink;
+    padding: $spacing-1;
+  }
+}

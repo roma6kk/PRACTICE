@@ -1,0 +1,36 @@
+@use './variables.scss' as *;
+
+.care__block {
+  display: flex;
+  margin: $spacing-6 0;
+  flex-direction: column;
+  background-color: $color-whitesmoke;
+
+  h2 {
+    width: 60%;
+  }
+
+  .care__block_content {
+    display: flex;
+    align-items: center;
+    gap: $spacing-6;
+
+    img {
+      height: 100%;
+      width: 30%;
+    }
+
+    .care__block_info {
+      .care__block_info_image {
+        border-top: $border-top-black;
+        display: flex;
+        align-items: center;
+        margin: $spacing-small 0rem;
+
+        img {
+          height: 2rem;
+        }
+      }
+    }
+  }
+}

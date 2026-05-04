@@ -1,0 +1,8 @@
+@use './variables.scss' as *;
+.Button {
+  background-color: $color-blue;
+  height: $spacing-2;
+  padding: 0 $spacing-1;
+  color: $color-white;
+  border: none;
+}

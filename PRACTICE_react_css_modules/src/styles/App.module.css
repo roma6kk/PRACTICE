@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  padding: 0 3rem;
+}
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #1a1a1a;
+}
